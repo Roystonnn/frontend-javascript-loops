@@ -27,7 +27,12 @@
 // console.log(salaries) geeft [3360, 2467.5, 2940, 3675, 2940]
 // ==========================================
 
-const salaries = [3200, 2350, 2800, 3500, 2800];
+// const salaries = [3200, 2350, 2800, 3500, 2800];
+//
+// for (let i = 0; i < salaries.length; i++) {
+//     salaries[i] *= 1.05
+//     console.log(salaries[i]);
+// }
 
 
 // ==========================================
@@ -39,7 +44,13 @@ const salaries = [3200, 2350, 2800, 3500, 2800];
 // console.log(birthYears) geeft [30, 28, 35, 22, 43]
 // ==========================================
 
-const birthYears = [1995, 1997, 1990, 2003, 1982];
+// const birthYears = [1995, 1997, 1990, 2003, 1982];
+// const currentYear = 2025;
+//
+// for (let i = 0; i < birthYears.length; i++) {
+//     birthYears[i] = currentYear - birthYears[i];
+//     console.log(birthYears);
+// }
 
 
 // ==========================================
@@ -51,8 +62,17 @@ const birthYears = [1995, 1997, 1990, 2003, 1982];
 // Verwachte uitkomst:
 // console.log(leaveHours) geeft [12, 4.5, 4, 3.5, 1.5]
 // ==========================================
-
-const leaveHours = [6, 9, 2, 7, 3];
+//
+// const leaveHours = [6, 9, 2, 7, 3];
+//
+// for (let i = 0; i < leaveHours.length; i++) {
+//     if (i % 2 === 0) {
+//         console.log(leaveHours[i] *= 2);
+//     }
+//     else if (i % 1 === 0) {
+//         console.log(leaveHours[i] *= 0.5);
+//     }
+// }
 
 
 // ==========================================
