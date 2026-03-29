@@ -15,13 +15,18 @@
 // 	'Beste Otis, je salaris van €2800,- is zojuist overgemaakt. Val me nu alsjeblieft niet meer lastig.',
 // ==========================================
 
-const salaryDetails = [
-	{name: 'Max', salary: 3200},
-	{name: 'Sophia', salary: 2350},
-	{name: 'Ali', salary: 2800},
-	{name: 'Nina', salary: 3500},
-	{name: 'Otis', salary: 2800}
-];
+// const salaryDetails = [
+// 	{name: 'Max', salary: 3200},
+// 	{name: 'Sophia', salary: 2350},
+// 	{name: 'Ali', salary: 2800},
+// 	{name: 'Nina', salary: 3500},
+// 	{name: 'Otis', salary: 2800}
+// ];
+//
+// for (let i = 0; i < salaryDetails.length; i++) {
+// 	console.log("Beste " + salaryDetails[i].name + "," + " je salaris van €" + salaryDetails[i].salary + ". Val me nu alsjeblieft niet meer lastig.");
+// }
+
 
 // ==========================================
 // Opdracht 2. Wanneer iemand een verlof-aanvraag doet, moet Bob eerst uit zijn hoofd uitrekenen of deze medewerker nog
